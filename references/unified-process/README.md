@@ -5,8 +5,18 @@ Start with [the field guide](field-guide.md), then open the source documents bel
 ## Which source answers which question?
 
 - **Original Unified Process (UP):** Ivar Jacobson, Grady Booch, and James Rumbaugh, *The Unified Software Development Process* (Addison-Wesley, 1999; original ISBN 9780201571691). [Publisher's record and sample contents](https://www.informit.com/store/unified-software-development-process-paperback-9780321822000). Use the book for the original requirements, analysis, design, implementation, and test models and how they relate. No authorized full download was verified; no copy is included.
-- **Rational Unified Process (RUP):** IBM/Rational's elaboration and packaged process. [Best Practices for Software Development Teams](https://public.dhe.ibm.com/software/rational/web/whitepapers/2003/rup_bestpractices.pdf) explains iterations, phases, milestones, and disciplines. [An Enabler for Higher Process Maturity](https://public.dhe.ibm.com/software/rational/web/whitepapers/2003/rup_tp178.pdf) covers tailoring and the development case. [Using RUP for Small Projects](https://public.dhe.ibm.com/software/rational/web/whitepapers/2003/tp183.pdf) is a specific lightweight tailoring example, not the definition of UP. These papers are linked, not redistributed. If you download them from IBM, keep local copies in the Git-ignored .downloads directory alongside the other references.
+- **Rational Unified Process (RUP):** IBM/Rational's elaboration and packaged process. The [three IBM white papers](#rup-white-papers) cover the process and show how teams tailor it.
 - **Open Unified Process (OpenUP):** Eclipse's lighter variant and the practical offline specification in this directory. Its terminology is not automatically a requirement of original UP: for example, its Architecture Notebook does not imply that every UP project must use that artifact name or format.
+
+## RUP white papers
+
+Open the local PDFs to read offline. They are stored in the Git-ignored `.downloads/` directory. For a fresh checkout, save each IBM original there under its original filename.
+
+| Local PDF | What to read it for | Source |
+| --- | --- | --- |
+| [Best Practices for Software Development Teams](.downloads/rup_bestpractices.pdf) | Iterations, phases, milestones, and disciplines. | [IBM original](https://public.dhe.ibm.com/software/rational/web/whitepapers/2003/rup_bestpractices.pdf) |
+| [An Enabler for Higher Process Maturity](.downloads/rup_tp178.pdf) | Tailoring RUP and documenting the development case. | [IBM original](https://public.dhe.ibm.com/software/rational/web/whitepapers/2003/rup_tp178.pdf) |
+| [Using RUP for Small Projects](.downloads/tp183.pdf) | A lightweight tailoring example, not the definition of UP. | [IBM original](https://public.dhe.ibm.com/software/rational/web/whitepapers/2003/tp183.pdf) |
 
 ## Local OpenUP source
 
