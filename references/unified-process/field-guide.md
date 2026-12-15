@@ -13,7 +13,7 @@ The four phases describe a project's evolving goals and risk, not four kinds of 
 | Construction | Is the integrated increment sufficiently complete and tested for users to try? | Implemented scenarios, integrated build, test evidence, defects and transition readiness. |
 | Transition | Does the released system work for its users in the target environment? | Deployment and acceptance results, release or rollback procedures, feedback and unresolved issues. |
 
-Do not infer that passing a milestone means all requirements or designs are complete. Use architecture to guide decisions and iteration order; an architecture diagram is not test evidence. See the OpenUP lifecycle and breakdown in the source index. RUP names the corresponding checkpoints Lifecycle Objectives, Lifecycle Architecture, Initial Operational Capability and Product Release; don't assume OpenUP uses all of those names.
+Do not infer that passing a milestone means all requirements or designs are complete. Use architecture to guide decisions and iteration order; an architecture diagram is not test evidence. See the OpenUP [lifecycle description](upstream/openup/process.openup.base/deliveryprocesses/openup_lifecycle_EE511F3A.html_desc.html) and [work-product breakdown](upstream/openup/process.openup.base/deliveryprocesses/openup_lifecycle_EE511F3A.html_wpbs.html). The RUP [Best Practices paper](.downloads/rup_bestpractices.pdf) names the corresponding checkpoints Lifecycle Objectives, Lifecycle Architecture, Initial Operational Capability and Product Release; don't assume OpenUP uses all of those names.
 
 ## Trace one scenario through the models
 
@@ -38,3 +38,5 @@ Academy illustration, not an upstream template:
 | Acceptance AC-07 | Submit a request, suppress its response, retry the same key, and observe one publication and the same receipt. Record what was run, against which revision, and the observed result. |
 
 When inspecting source, walk the links backwards. If a link is missing or the code contradicts the behavior, mark the gap and separate observed behavior from intended behavior; don't invent a rationale. If the project has its own trace IDs or artifact names, keep them.
+
+For examples of tailoring the process, see [An Enabler for Higher Process Maturity](.downloads/rup_tp178.pdf) for the development case and [Using RUP for Small Projects](.downloads/tp183.pdf) for a small-team example.

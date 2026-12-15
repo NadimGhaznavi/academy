@@ -10,13 +10,13 @@ Start with [the field guide](field-guide.md), then open the source documents bel
 
 ## RUP white papers
 
-Open the local PDFs to read offline. They are stored in the Git-ignored `.downloads/` directory. For a fresh checkout, save each IBM original there under its original filename.
+Open the local PDFs to read offline. They are stored in the Git-ignored `.downloads/` directory. For a fresh checkout, use the IBM download links under [Rights and provenance](#rights-and-provenance).
 
-| Local PDF | What to read it for | Source |
-| --- | --- | --- |
-| [Best Practices for Software Development Teams](.downloads/rup_bestpractices.pdf) | Iterations, phases, milestones, and disciplines. | [IBM original](https://public.dhe.ibm.com/software/rational/web/whitepapers/2003/rup_bestpractices.pdf) |
-| [An Enabler for Higher Process Maturity](.downloads/rup_tp178.pdf) | Tailoring RUP and documenting the development case. | [IBM original](https://public.dhe.ibm.com/software/rational/web/whitepapers/2003/rup_tp178.pdf) |
-| [Using RUP for Small Projects](.downloads/tp183.pdf) | A lightweight tailoring example, not the definition of UP. | [IBM original](https://public.dhe.ibm.com/software/rational/web/whitepapers/2003/tp183.pdf) |
+| Local PDF | What to read it for |
+| --- | --- |
+| [Best Practices for Software Development Teams](.downloads/rup_bestpractices.pdf) | Iterations, phases, milestones, and disciplines. |
+| [An Enabler for Higher Process Maturity](.downloads/rup_tp178.pdf) | Tailoring RUP and documenting the development case. |
+| [Using RUP for Small Projects](.downloads/tp183.pdf) | A lightweight tailoring example, not the definition of UP. |
 
 ## Local OpenUP source
 
@@ -40,5 +40,7 @@ bash references/unified-process/fetch-openup.sh
 This uses curl, sha256sum and unzip to download and verify the pinned [official archive](https://archive.eclipse.org/epf/downloads/OpenUP/published/openup_published_1.5.1.5_20121212.zip), then extract it under .downloads/openup/. The archive is about 4.6 MiB. Read the files directly; there is no need to execute the legacy applet or scripts.
 
 ## Rights and provenance
+
+IBM download links (online): [rup_bestpractices.pdf](https://public.dhe.ibm.com/software/rational/web/whitepapers/2003/rup_bestpractices.pdf), [rup_tp178.pdf](https://public.dhe.ibm.com/software/rational/web/whitepapers/2003/rup_tp178.pdf), [tp183.pdf](https://public.dhe.ibm.com/software/rational/web/whitepapers/2003/tp183.pdf). Save each file in `.downloads/` under its original filename to use the offline links above.
 
 The snapshots under upstream/openup/ retain their upstream notices and are provided separately under [EPL-1.0](upstream/EPL-1.0.txt), not relicensed under Academy's repository license. See [About This Content](upstream/openup/about.htm), [EPF copyright](upstream/openup/core.default.release_copyright.base/guidances/supportingmaterials/epf_copyright_C3031062.html) and [IP notices](upstream/openup/core.default.release_copyright.base/guidances/supportingmaterials/intellectual_property_notices_B077124A.html). The [Eclipse release directory](https://archive.eclipse.org/justj/?file=epf/downloads/OpenUP/published) provides the complete upstream distribution.
