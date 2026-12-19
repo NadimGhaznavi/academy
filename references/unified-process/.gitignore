@@ -1,1 +1,4 @@
 /.downloads/
+
+# Keep local USDP scans, figures and reading aids out of Git.
+/USDP*

@@ -29,8 +29,13 @@ while IFS=$'\t' read -r name url; do
     continue
   fi
   tmp="$(mktemp "$dest/.cwm-part.XXXXXX")"
+  # OMG returns HTTP 403 for the bare Mozilla/5.0 user agent.
   curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
-    --user-agent 'Mozilla/5.0' --connect-timeout 15 --max-time 90 --retry 2 --output "$tmp" "$url"
+    --user-agent 'Academy-CWM/1.0' --connect-timeout 15 --max-time 90 --retry 2 --output "$tmp" "$url" || {
+      status=$?
+      printf 'Failed to fetch %s from %s\n' "$name" "$url" >&2
+      exit "$status"
+    }
   if ! printf '%s  %s\n' "$expected" "$tmp" | sha256sum --check --status; then
     printf 'SHA-256 mismatch: %s. Check the OMG source before updating the manifest.\n' "$name" >&2
     exit 1
